@@ -6,12 +6,11 @@
       "__rawKey__vim.diagnostic.severity.HINT" = "󰌵";
       "__rawKey__vim.diagnostic.severity.INFO" = " ";
     };
-    virtual_lines = true;
+    virtual_lines = {current_line = true;};
     virtual_text = true;
   };
 
   plugins = {
-    ltex-extra.enable = true;
     lsp = {
       enable = true;
       servers = {
@@ -25,7 +24,7 @@
         # Java
         jdtls.enable = true;
         # LaTeX
-        ltex.enable = true;
+        ltex_plus.enable = true;
         # Nix
         nixd.enable = true;
         # Python
@@ -66,9 +65,9 @@
       return dict
     end
 
-    vim.lsp.config["ltex"] = {
+    vim.lsp.config["ltex_plus"] = {
       settings = {
-        ltex = {
+        ltex_plus = {
           language = "en-US",
           dictionary = {
             ["en-US"] = languages.readDictFiles("en-US"),
