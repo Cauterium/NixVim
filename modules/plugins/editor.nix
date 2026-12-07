@@ -1,5 +1,8 @@
-{config, pkgs, ...}:
-let
+{
+  config,
+  pkgs,
+  ...
+}: let
   treesitter-ipynb = pkgs.tree-sitter.buildGrammar {
     language = "ipynb";
     version = "0.0.0";
@@ -24,7 +27,6 @@ in {
     indent-blankline.enable = true;
     lint.enable = true;
     lualine.enable = true;
-    neo-tree.enable = true;
     notify.enable = true;
     nvim-autopairs.enable = true;
     snacks.enable = true;
@@ -32,6 +34,18 @@ in {
     trouble.enable = true;
     web-devicons.enable = true;
     which-key.enable = true;
+
+    neo-tree = {
+      enable = true;
+      settings = {
+        close_if_last_window = true;
+        default_component_configs.indent.with_expanders = true;
+        filesystem = {
+          follow_current_file.enabled = true;
+          group_empty_dirs = true;
+        };
+      };
+    };
 
     treesitter = {
       enable = true;
