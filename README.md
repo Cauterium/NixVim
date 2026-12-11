@@ -4,9 +4,10 @@ My Neovim config using nixvim.
 
 ## Configuring
 
-To start configuring, just add or modify the nix files in `./config`.
-If you add a new configuration file, remember to add it to the
-[`config/default.nix`](./config/default.nix) file
+To start configuring, just add or modify the nix files in `./modules`.
+Every `.nix` file in that directory is picked up automatically (via
+[import-tree](https://github.com/vic/import-tree)); files prefixed with `_`
+are skipped.
 
 ## Testing your new configuration
 
@@ -19,5 +20,5 @@ nix run .
 To run my configuration, you can run:
 
 ```
-nix run 'github:Cauterium/nixvim'
+nix run 'github:Cauterium/NixVim'
 ```
