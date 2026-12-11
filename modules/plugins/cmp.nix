@@ -2,10 +2,8 @@
   plugins = {
     copilot-lua.enable = true;
     copilot-lua.settings = {
-      copilot = {
-        panel = {enabled = false;};
-        suggestion = {enabled = false;};
-      };
+      panel.enabled = false;
+      suggestion.enabled = false;
     };
     luasnip.enable = true;
     friendly-snippets.enable = true;
@@ -89,11 +87,4 @@
       };
     };
   };
-
-  extraConfigLua = ''
-    require("copilot").setup({
-      suggestion = { enabled = false },
-      panel = { enabled = false },
-    })
-  '';
 }
