@@ -1,6 +1,5 @@
-{
+{lib, ...}: {
   nixpkgs.config.allowUnfree = true;
-  nixpkgs.config.allowUnfreePredicate = _: true;
 
   clipboard = {
     providers.wl-copy.enable = true;
@@ -8,7 +7,6 @@
   };
 
   globals = {
-    autoformat = true;
     mapleader = " ";
   };
 
@@ -33,12 +31,12 @@
     foldenable = false;
 
     termguicolors = true;
+    winborder = "rounded";
     splitright = true;
     splitbelow = true;
 
     ignorecase = true;
 
-    spellfile = "/home/cauterium/.local/share/nvim/spell/en.utf-8.add";
+    spellfile = lib.nixvim.mkRaw ''vim.fn.stdpath("data") .. "/spell/en.utf-8.add"'';
   };
-
 }
