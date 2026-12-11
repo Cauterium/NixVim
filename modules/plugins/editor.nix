@@ -24,12 +24,8 @@ in {
     colorizer.enable = true;
     commentary.enable = true;
     illuminate.enable = true;
-    indent-blankline.enable = true;
-    lint.enable = true;
     lualine.enable = true;
-    notify.enable = true;
     nvim-autopairs.enable = true;
-    snacks.enable = true;
     todo-comments.enable = true;
     trouble.enable = true;
     web-devicons.enable = true;
