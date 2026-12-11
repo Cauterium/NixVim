@@ -1,4 +1,4 @@
-{...}: {
+{
   plugins.conform-nvim = {
     enable = true;
     autoInstall = {
@@ -8,7 +8,8 @@
 
     settings = {
       format_on_save = {
-        timeout_ms = 200;
+        # google-java-format has a JVM cold start that exceeds 200ms
+        timeout_ms = 1000;
         lsp_format = "fallback";
       };
       formatters_by_ft = {
@@ -16,6 +17,7 @@
         c = ["clang-format"];
         cpp = ["clang-format"];
         java = ["google-java-format"];
+        plaintex = ["latexindent"];
         tex = ["latexindent"];
         latex = ["latexindent"];
         python = ["ruff_format" "isort"];
