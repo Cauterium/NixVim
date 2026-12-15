@@ -9,6 +9,7 @@
     lintersByFt = {
       bash = ["shellcheck"];
       sh = ["shellcheck"];
+      kotlin = ["ktlint"];
       markdown = ["markdownlint-cli2"];
       nix = ["statix"];
       python = ["ruff"];
@@ -20,6 +21,7 @@
 
     linters = {
       shellcheck.cmd = lib.getExe pkgs.shellcheck;
+      ktlint.cmd = lib.getExe pkgs.ktlint;
       ruff.cmd = lib.getExe pkgs.ruff;
       statix.cmd = lib.getExe pkgs.statix;
       markdownlint-cli2.cmd = lib.getExe pkgs.markdownlint-cli2;

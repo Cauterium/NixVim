@@ -17,6 +17,7 @@
         c = ["clang-format"];
         cpp = ["clang-format"];
         java = ["google-java-format"];
+        kotlin = ["ktlint"];
         plaintex = ["latexindent"];
         tex = ["latexindent"];
         latex = ["latexindent"];

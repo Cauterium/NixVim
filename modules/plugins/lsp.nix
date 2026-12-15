@@ -23,10 +23,14 @@
         hls.installGhc = true;
         # Java
         jdtls.enable = true;
+        # Kotlin
+        kotlin_language_server.enable = true;
         # LaTeX
         ltex_plus.enable = true;
         # Nix
         nixd.enable = true;
+        # XML (Android manifests/layouts)
+        lemminx.enable = true;
         # Python
         pylsp.enable = true;
         # Rust
